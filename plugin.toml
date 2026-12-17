@@ -1,0 +1,10 @@
+#:schema https://raw.githubusercontent.com/anomalyco/opencode/v2.6.0/packages/desktop/plugins/plugin.schema.json
+id = "quota-rune"
+name = "Quota for Rune"
+version = "1.5.1"
+contract = "1.20"
+description = "Subscription limits, balances, usage analytics with sorted chat history, per-model shares, full-range daily token chart and per-chat model breakdowns from @slkiser/opencode-quota in a Rune Desktop strip and panel"
+authors = ["hydroimperium"]
+license = "MIT"
+capabilities = ["server-write"]
+entry = "init.js"
